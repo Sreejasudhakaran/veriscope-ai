@@ -2,11 +2,11 @@
 
 A comprehensive full-stack web application that collects detailed product information through intelligent AI-driven questions and generates structured transparency reports.
 
-## 🚀 Project Overview
+## Project Overview
 
 This platform enables companies to create detailed transparency reports for their products, helping consumers make informed, ethical decisions. The system uses AI to generate intelligent follow-up questions based on product data, ensuring comprehensive transparency reporting.
 
-## 🏗️ Architecture
+##  Architecture
 
 - **Frontend**: React + TypeScript + TailwindCSS
 - **Backend**: Node.js + Express + MongoDB
@@ -15,7 +15,7 @@ This platform enables companies to create detailed transparency reports for thei
 - **PDF Generation**: jsPDF
 - **Deployment**: Vercel (Frontend), Railway (Backend & AI)
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 /
@@ -77,7 +77,7 @@ PORT=8000
 OPENAI_API_KEY=your-openai-key
 ```
 
-## ✨ Features
+##  Features
 
 ### Core Features
 - **Dynamic Multi-Step Form**: Intelligent form with conditional logic
@@ -128,7 +128,7 @@ Analyzes product responses and computes a transparency score (0-100) based on:
 - Sustainability claims
 - Certifications
 
-## 📊 Sample Product Entry
+##  Sample Product Entry
 
 ### Input Data
 ```json
@@ -151,7 +151,7 @@ The system generates a comprehensive PDF report including:
 - Transparency score
 - Recommendations
 
-## 🎨 Design System
+##  Design System
 
 ### Color Palette
 - Primary: #10B981 (Emerald)
@@ -170,7 +170,7 @@ The system generates a comprehensive PDF report including:
 - Accessible form controls
 - Responsive grid system
 
-## 🚀 Deployment
+##  Deployment
 
 ### Frontend (Vercel)
 ```bash
@@ -190,7 +190,7 @@ cd ai-service
 # Deploy to Railway with Python runtime
 ```
 
-## 🔒 Security Features
+##  Security Features
 
 - Input validation and sanitization
 - CORS configuration
@@ -207,7 +207,7 @@ cd ai-service
 - Caching strategies
 - CDN integration
 
-## 🧠 AI Development Reflection
+##  AI Development Reflection
 
 ### How AI Tools Were Used in Development
 
@@ -239,7 +239,7 @@ Throughout this project, AI tools played a crucial role in enhancing productivit
 - **Transparency**: Made scoring methodology clear and explainable
 - **Continuous Improvement**: Built feedback loops for system enhancement
 
-## 🤝 Contributing
+##  Contributing
 
 1. Fork the repository
 2. Create a feature branch
@@ -247,14 +247,3 @@ Throughout this project, AI tools played a crucial role in enhancing productivit
 4. Push to the branch
 5. Create a Pull Request
 
-## 📄 License
-
-This project is licensed under the MIT License.
-
-## 📞 Contact
-
-For questions or support, contact: people@altibbe.com
-
----
-
-**Built with ❤️ for Altibbe | Hedamo Product Transparency Initiative**
